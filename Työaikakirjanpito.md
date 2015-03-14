@@ -7,3 +7,15 @@
 * Heroku-integraatio
 * Travis-integraatio
 * Wiki-sivun luominen aloitettu
+
+## Torstai 12.3.2015
+1h
+* Oleellisimmat modelit luotu
+
+## Lauantai 14.3.2015
+5h
+* Github omniauth
+* Twitter bootstrap
+* Käyttäjä voi kirjautua
+* Käyttäjä voi luoda keskusteluita
+* Käyttäjä voi kirjoittaa viestejä keskusteluihin
