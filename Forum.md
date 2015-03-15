@@ -42,4 +42,4 @@ Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin ki
 
 ## Testausperiaate
 
-Sovelluksesta on testattu sovelluksen modelit siten, että niiden luominen annetuilla arvoilla on mahdollista.
+Sovelluksesta on yksikkötestattu sovelluksen modelit siten, että niiden luominen annetuilla arvoilla on mahdollista.
