@@ -28,7 +28,7 @@ Kun käyttäjä kirjautuu palveluun, avautuu hänelle mahdollisuus aloittaa uusi
 
 ![](https://github.com/jlehvae/forum/blob/master/frontpage_signed.png)
 
-Uuden keskustelun luonti on hyvin yksinkertaista. Sitä varten ei tarvitse syöttää kuin keskustelun aihe:
+Uuden keskustelun luonti on hyvin yksinkertaista. Sitä varten ei tarvitse syöttää kuin keskustelun aihe ja painaa nappia "Create Discussion":
 
 ![](https://github.com/jlehvae/forum/blob/master/new_discussion.png)
 
