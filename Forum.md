@@ -48,4 +48,4 @@ Sovelluksesta on yksikkötestattu seuraavat modelit:
 * Discussion
 * User
 
-Nämä neljä modelia ovat sovelluksen kannalta oleellisia komponentteja. Niiden yksikkötestit testaavat, että modelien luominen onnistuu sovelluksen vaatimalla tavalla ja että niitä ei voi luoda muilla tavoilla. Lisäksi testit testaavat, että modeleissa määritellyt validoinnit sekä muutama scope-apumetodi toimivat.
+Nämä neljä modelia ovat sovelluksen kannalta oleellisia komponentteja. Niiden yksikkötestit testaavat, että modelien luominen onnistuu sovelluksen vaatimalla tavalla ja että niitä ei voi luoda muilla tavoilla. Lisäksi testit testaavat, että modeleissa määritellyt validoinnit sekä muutama scope-apumetodi toimivat oikein.
