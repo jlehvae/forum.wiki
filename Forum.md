@@ -6,6 +6,8 @@ Sivustolla voi aloittaa uusia keskusteluita. Keskusteluihin voi lähettää vies
 
 ## Käyttöohje
 
+![](https://github.com/jlehvae/forum/blob/master/frontpage.png)
+
 ## Datamalli
 
 ## Testausperiaate
