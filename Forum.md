@@ -41,3 +41,5 @@ Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin ki
 ![](https://github.com/jlehvae/forum/blob/master/datamodel.png)
 
 ## Testausperiaate
+
+Sovelluksesta on testattu sovelluksen modelit siten, että niiden luominen annetuilla arvoilla on mahdollista.
