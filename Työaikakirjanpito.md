@@ -19,3 +19,15 @@
 * Käyttäjä voi kirjautua
 * Käyttäjä voi luoda keskusteluita
 * Käyttäjä voi kirjoittaa viestejä keskusteluihin
+
+## Sunnuntai 15.3.2015
+
+* sivuston tyylittelyä
+* testaus
+* Github avatar
+* keskustelun postauksia voi tykätä
+* optimointia
+* käyttöohje
+* kuvaus käyttötarkoituksesta
+* datamalli
+* testaussuunnitelma
