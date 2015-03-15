@@ -38,4 +38,6 @@ Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin ki
 
 ## Datamalli
 
+![](https://github.com/jlehvae/forum/blob/master/datamodel.png)
+
 ## Testausperiaate
