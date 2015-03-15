@@ -8,19 +8,33 @@ Sivustolla voi aloittaa uusia keskusteluita. Keskusteluihin voi lähettää vies
 
 Sovelluksen käyttäjä voi olla joko kirjautunut tai kirjautumaton. Palveluun voi kirjautua sivun ylälaidasta löytyvän linkin "Sign in with Github" kautta. Kirjautuminen vaatii tunnuksen Githubiin.
 
+### Kirjautumaton käyttäjä
+
 Kirjautumattomalle käyttäjälle etusivu näyttää tältä:
 
 ![](https://github.com/jlehvae/forum/blob/master/frontpage.png)
 
 Etusivulla on kaikki palvelusta löytyvät keskustelut listattuna. Ylimpänä listalla ovat viimeksi aktiivisina olleet keskustelut. Keskustelun otsikkoa (title) painamalla pääsee lukemaan keskustelun viestejä. Otsikon perässä oleva numero kuvaa keskusteluun lähetettyjen viestien lukumäärää. Sen perässä kerrotaan myös kuka keskustelun on aloittanut ja milloin.
 
+Kesksutelun otsikkoa painamalla avautuu keskustelun sivu:
+
 ![](https://github.com/jlehvae/forum/blob/master/discussion.png)
+
+Keskustelun sivulla näkyy keskustelun otsikko / aihe sivun ylälaidassa. Tämän alta löytyy kaikki keskusteluun lähetetyt viestit. Jokaisen viestin yhteydessä näytetään viestin kirjoittaneen käyttäjän avatar (sama kuin käyttäjän Githubissa oleva avatar) ja nimi, sekä tieto milloin viesti on lähetetty. Jokaiselta viestiltä löytyy myös tykkäyksiä. Tykkäys voi olla joko positiivinen (vihreässä laatikossa oleva numero) tai negatiivinen (punaisessa laatikossa oleva numero). Viestit on listattu siten, että vanhin viesti on ylimpänä ja uusin viesti alimpana.
+
+### Kirjautunut käyttäjä
+
+Kun käyttäjä kirjautuu palveluun, avautuu hänelle mahdollisuus aloittaa uusia keskusteluita. Tämä tapahtuu sivun headerista löytyvän pudotusvalikon alta tai etusivulta "New Discussion" -linkin kautta:
 
 ![](https://github.com/jlehvae/forum/blob/master/frontpage_signed.png)
 
-![](https://github.com/jlehvae/forum/blob/master/discussion_signed.png)
+Uuden keskustelun luonti on hyvin yksinkertaista. Sitä varten ei tarvitse syöttää kuin keskustelun aihe:
 
 ![](https://github.com/jlehvae/forum/blob/master/new_discussion.png)
+
+Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin kirjautumattomalle käyttäjälle. Pieniä poikkeuksia kuitenkin toiminnallisuudessa ja ulkoasussa löytyy. Kirjautunut käyttäjä voi positiivisia tai negatiivisia tykkäyksiä painamalla tykätä viesteistä. Tämän lisäksi keskustelun viimeisen viestin alta löytyy lomake, jonka avulla kirjautunut käyttäjä voi osallistua keskusteluun lisäämällä siihen uuden viestin:
+
+![](https://github.com/jlehvae/forum/blob/master/discussion_signed.png)
 
 ## Datamalli
 
