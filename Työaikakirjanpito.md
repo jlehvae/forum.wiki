@@ -21,7 +21,7 @@
 * Käyttäjä voi kirjoittaa viestejä keskusteluihin
 
 ## Sunnuntai 15.3.2015
-14h
+12h
 * sivuston tyylittelyä
 * testaus
 * Github avatar
