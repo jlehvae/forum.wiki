@@ -42,4 +42,10 @@ Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin ki
 
 ## Testausperiaate
 
-Sovelluksesta on yksikkötestattu sovelluksen modelit siten, että niiden luominen annetuilla arvoilla on mahdollista.
+Sovelluksesta on yksikkötestattu seuraavat modelit:
+* Like
+* Post
+* Discussion
+* User
+
+Nämä neljä modelia ovat sovelluksen kannalta oleellisia komponentteja. Niiden yksikkötestit testaavat, että modelien luominen onnistuu sovelluksen vaatimalla tavalla ja että niitä ei voi luoda muilla tavoilla. Lisäksi testit testaavat, että modeleissa määritellyt validoinnit sekä muutama scope-apumetodi toimivat.
