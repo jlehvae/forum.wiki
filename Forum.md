@@ -1,7 +1,11 @@
-= Käyttötarkoitus
+## Käyttötarkoitus
 
-= Käyttöohje
+Sivuston tarkoitus on toimia kommunikointivälineenä sitä käyttäville käyttäjille.
 
-= Datamalli
+Sivustolla voi aloittaa uusia keskusteluita. Keskusteluihin voi lähettää viestejä. Viesteistä voi tykätä tai niitä voi vihata. Viestien tykkäyksistä ja vihauksista muut käyttäjät voivat päätellä onko viesti ollut muiden mielestä asiallinen.
 
-= Testausperiaate
+## Käyttöohje
+
+## Datamalli
+
+## Testausperiaate
