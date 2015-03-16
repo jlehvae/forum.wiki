@@ -31,3 +31,7 @@
 * kuvaus käyttötarkoituksesta
 * datamalli
 * testaussuunnitelma
+
+## Maanantai 16.2.2015
+1h
+* testailua ja pieniä korjauksia kirjautumiseen
