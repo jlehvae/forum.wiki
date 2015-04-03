@@ -42,6 +42,8 @@ Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin ki
 
 ## Testausperiaate
 
+Sovelluksen testit ajetaan Continuous Integration -periaatteen mukaisesti Travisissa aina, kun GitHubin master branchiin pushataan uusia committeja. Sovellus myös deployataan Herokuun mikäli jokainen testi menee onnistuneesti läpi.
+
 Sovelluksesta on yksikkötestattu seuraavat modelit:
 * Like
 * Post
@@ -49,3 +51,5 @@ Sovelluksesta on yksikkötestattu seuraavat modelit:
 * User
 
 Nämä neljä modelia ovat sovelluksen kannalta oleellisia komponentteja. Niiden yksikkötestit testaavat, että modelien luominen onnistuu sovelluksen vaatimalla tavalla ja että niitä ei voi luoda muilla tavoilla. Lisäksi testit testaavat, että modeleissa määritellyt validoinnit sekä muutama scope-apumetodi toimivat oikein.
+
+Sovellukselle on kirjoitettu myös funktionaalisia testejä, jotka testaavat Likes-, Posts-, ja Discussions controllerien toimintaa. Testit simuloivat kirjautuneen käyttäjän toimia sivustolla. Käyttäjän kirjautuminen on jätetty testien ulkopuolelle, sillä suurin osa logiikasta tapahtuu omniauth gemin ja GitHubin rajapintojen toimesta.
