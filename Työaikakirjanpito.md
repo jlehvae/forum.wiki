@@ -35,3 +35,11 @@
 ## Maanantai 16.2.2015
 1h
 * testailua ja pieniä korjauksia kirjautumiseen
+
+## Perjantai 3.4.2015
+6h
+* korjattu uuden viestin lisääminen keskusteluun
+* lisätty virheviesti jos uuden viestin validointi ei mene läpi
+* poistettu turhaa koodia
+* funktionaaliset testit kirjoitettu Like, Post ja Discussion näkymiä varten
+* päivitetty testaussuunnitelmaa
