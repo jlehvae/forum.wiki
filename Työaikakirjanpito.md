@@ -43,3 +43,10 @@
 * poistettu turhaa koodia
 * funktionaaliset testit kirjoitettu Like, Post ja Discussion näkymiä varten
 * päivitetty testaussuunnitelmaa
+
+## Maanantai 8.4.2015
+6h
+* Etusivun ulkoasu uudistettu
+* navbar tyylitelty uudelleen
+* lisätty footer ja sille tyylit
+* lisätty scroll to top -palikka
