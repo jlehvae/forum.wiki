@@ -50,3 +50,8 @@
 * navbar tyylitelty uudelleen
 * lisätty footer ja sille tyylit
 * lisätty scroll to top -palikka
+
+## Tiistai 9.4.2015
+2h
+* päivitetty "uusi keskustelu" -sivun tyylejä
+* päivitetty uuden viestin luomiseen tarkoitetun lomakkeen tyylejä
