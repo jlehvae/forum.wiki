@@ -44,6 +44,10 @@ Keskustelun sivu kirjautuneelle käyttäjälle näyttää lähes samalta kuin ki
 
 Sovelluksen testit ajetaan Continuous Integration -periaatteen mukaisesti Travisissa aina, kun GitHubin master branchiin pushataan uusia committeja. Sovellus myös deployataan Herokuun mikäli jokainen testi menee onnistuneesti läpi.
 
+Testien tuloksia voi tarkastella Traviksen kautta build-logista täältä: [jlehvae/forum](https://travis-ci.org/jlehvae/forum)
+
+Testejä on yhteensä 27 kappaletta ja simplecov-gemin raportoima rivikattavuus on 100%.
+
 ### Yksikkötestit
 
 Sovelluksesta on yksikkötestattu seuraavat modelit:
