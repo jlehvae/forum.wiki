@@ -55,3 +55,7 @@
 2h
 * päivitetty "uusi keskustelu" -sivun tyylejä
 * päivitetty uuden viestin luomiseen tarkoitetun lomakkeen tyylejä
+
+## Sunnuntai 10.5.2015
+1.5h
+* päivitetty wikiin: testausperiaate, uudet kuvat käyttöohjeeseen sekä uusia tyylejä vastaavat kuvaukset
