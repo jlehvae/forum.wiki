@@ -14,7 +14,7 @@ Kirjautumattomalle käyttäjälle etusivu näyttää tältä:
 
 ![](https://github.com/jlehvae/forum/blob/master/frontpage.png)
 
-Etusivulla on kaikki palvelusta löytyvät keskustelut listattuna. Ylimpänä listalla ovat viimeksi aktiivisina olleet keskustelut. Keskustelun otsikkoa (title) painamalla pääsee lukemaan keskustelun viestejä. Otsikon perässä oleva numero kuvaa keskusteluun lähetettyjen viestien lukumäärää. Sen perässä kerrotaan myös kuka keskustelun on aloittanut ja milloin.
+Etusivulla on kaikki palvelusta löytyvät keskustelut listattuna. Ylimpänä listalla ovat viimeksi aktiivisina olleet keskustelut. Keskustelun otsikkoa (kuvassa "Demoefekti") painamalla pääsee lukemaan keskustelun viestejä. Keskustelun yhteydessä ilmoitetaan myös kuinka monta viestiä keskusteluun on lisätty (kuvassa "2 messages"), aikaleima milloin keskustelu on luotu, keskustelun aloittaja sekä keskustelun ensimmäinen viesti, jos keskustelussa on enemmän kuin nolla viestiä.
 
 Keskustelun otsikkoa painamalla avautuu yksittäisen keskustelun sivu:
 
